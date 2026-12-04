@@ -1,0 +1,2 @@
+202,karachi,islamabad,airblue,800,1000,2,22000,Scheduled,0,100
+201,lahore,karachi,pia,930,1115,1.75,18000,Scheduled,0,100

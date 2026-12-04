@@ -1,0 +1,12 @@
+205,Multan,Karachi,PIA,745,930,1.75,16000,Delayed,35,235
+202,Karachi,Islamabad,Airblue,800,1000,2,22000,Scheduled,0,100
+203,Islamabad,Lahore,SereneAir,1015,1115,1,12000,Delayed,20,220
+218,Sialkot,Karachi,SereneAir,900,1100,2,7000,Scheduled,0,100
+201,Lahore,Karachi,PIA,930,1115,1.75,18000,Scheduled,0,100
+206,Karachi,Lahore,AirSial,900,1045,1.75,19000,Delayed,10,210
+212,Faisalabad,Islamabad,Airblue,1300,1415,1.25,10000,Scheduled,0,100
+214,Quetta,Islamabad,PIA,1200,1330,1.5,10000,Scheduled,0,100
+208,Multan,Islamabad,SereneAir,1200,1330,1.5,8000,Scheduled,0,100
+210,Karachi,Multan,AirSial,1200,1330,1.5,7000,Scheduled,0,100
+216,Peshawar,Islamabad,Airblue,1100,1145,0.75,11000,Scheduled,0,100
+204,Lahore,Skardu,PIA,1100,1215,1.25,24000,Scheduled,0,100
